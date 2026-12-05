@@ -1,12 +1,12 @@
 {
-  "versionCode": 56,
-  "versionName": "0.32.0",
+  "versionCode": 110,
+  "versionName": "0.36.41",
   "applicationId": "app.entreamigos.mobile",
-  "sha256": "3E8958E33B2949CC2FA0419F956312C4ED7240E0DC44A7E52F5A0F8FBC758140",
-  "sizeBytes": 15850743,
+  "sha256": "93D6006D0BB099B70E377B1C37D5FB41E01F011990233557ACA4C9B694A1CBE5",
+  "sizeBytes": 20594017,
   "apiOrigin": "https://entre-amigos-client-pilot-production.nectof.workers.dev",
   "signerSha256": "285CE205364ACE57881246A92C86A3C9B2D0AD161D2FE97F53DB1E5360105C5E",
   "commerceEnabled": true,
-  "notificationsEnabled": false,
+  "notificationsEnabled": true,
   "updatesViaDownloadPage": true
 }
